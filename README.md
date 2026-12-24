@@ -2,8 +2,8 @@
 
 
 > [!NOTE]
-> **📌 仓库状态** · 🟢 活跃 · `Markdown` · 最近推送 2026-12-10 · 13 次提交 · **千界花园 H11 系**
-> 🏠 [账户主页](https://github.com/yimeng2026) ｜ 🗂 [全目录 garden-index](https://github.com/yimeng2026/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/yimeng2026/garden-registry)
+> **📌 仓库状态** · 🟢 活跃 · `Markdown` · 最近推送 2026-12-25 · 提交历史见 [commits](https://github.com/YIMENGLAOSHI/garden-archive-decision/commits/main) · **千界花园 H11 系**
+> 🏠 [账户主页](https://github.com/YIMENGLAOSHI) ｜ 🗂 [全目录 garden-index](https://github.com/YIMENGLAOSHI/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/YIMENGLAOSHI/garden-registry)
 
 不造介质：对 LTO 磁带、蓝光、5D 玻璃、HAMR 近线盘做 **TCO/寿命/吞吐/能耗的公开决策模型**（含灵敏度分析与数据来源分级），输出「什么场景该选什么」的可复核结论。
 
@@ -58,6 +58,6 @@ PY
 
 | 项目 | 关系 |
 |---|---|
-| [garden-enclosure](https://github.com/yimeng2026/garden-enclosure) | HAMR 采购验证工作包 |
+| [garden-enclosure](https://github.com/YIMENGLAOSHI/garden-enclosure) | HAMR 采购验证工作包 |
 
-**完整目录**：[garden-index](https://github.com/yimeng2026/garden-index)
+**完整目录**：[garden-index](https://github.com/YIMENGLAOSHI/garden-index)
