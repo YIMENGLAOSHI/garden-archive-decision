@@ -1,3 +1,3 @@
 # 让 GitHub 的语言统计反映项目本身，而不是发布用的容器文件。
 # 加 docker-publish 后，Dockerfile 一度把这些仓的主语言顶成了 Dockerfile。
-Dockerfile linguist-detectable=false
+Dockerfile linguist-detectable=false linguist-generated=true
